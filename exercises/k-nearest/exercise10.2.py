@@ -1,0 +1,1 @@
+# Suppose Netlix nominates a group of “inluencers.” For example, Quentin Tarantino and Wes Anderson are inluencers on Netlix, so their ratings count for more than a normal user’s. How would you change the recommendations system so it’s biased toward the ratings of inluencers?

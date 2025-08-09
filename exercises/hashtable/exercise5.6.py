@@ -1,0 +1,1 @@
+# A mapping from battery size to power. he sizes are A, AA, AAA, and AAAA

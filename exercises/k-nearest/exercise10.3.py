@@ -1,0 +1,1 @@
+# Netlix has millions of users. he earlier example looked at the ive closest neighbors for building the recommendations system. Is this too low? Too high?
